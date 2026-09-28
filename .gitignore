@@ -1,29 +1,10 @@
-# Virtual environment
 .venv/
-venv/
-env/
-
-# Python cache
+.vscode/
 __pycache__/
-*.py[cod]
-*$py.class
-
-# Jupyter
 .ipynb_checkpoints/
 
-# VS Code
-.vscode/
-
-# OS files
+*.pyc
 .DS_Store
-Thumbs.db
 
-# Temporary files
-*.tmp
-*.log
-
-# Personal / unnecessary project files
-Certificate/
-
-# Reference / instructional material
-Reference Material/
+# Optional large/private outputs
+models/*.joblib

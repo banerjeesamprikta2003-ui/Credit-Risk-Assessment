@@ -1,0 +1,16 @@
+Feature_Clean,Mean_Abs_SHAP
+max_delay_severity,0.28700364
+delay_months_count,0.26954204
+PAY_0,0.20315635
+max_utilization_proxy,0.097927116
+LIMIT_BAL,0.078819245
+bill_amount_std,0.06533313
+recent_bill_change,0.060930558
+recent_delay_severity,0.05859909
+zero_payment_months,0.057853032
+PAY_AMT1,0.057706084
+PAY_AMT2,0.055026896
+avg_utilization_proxy,0.05077999
+PAY_AMT3,0.045292307
+payment_to_bill_ratio,0.040977847
+BILL_AMT1,0.039131872

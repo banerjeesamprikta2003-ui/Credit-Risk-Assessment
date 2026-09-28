@@ -1,0 +1,17 @@
+{
+    "dataset_rows": 30000,
+    "selected_model": "XGBoost",
+    "calibration": "Sigmoid",
+    "decision_threshold": 0.3153,
+    "test_accuracy": 0.7953,
+    "test_precision": 0.5358,
+    "test_recall": 0.5584,
+    "test_f1": 0.5469,
+    "test_roc_auc": 0.7828,
+    "test_pr_auc": 0.5632,
+    "test_brier_score": 0.1348,
+    "top_10_capture_rate": 0.3173,
+    "top_10_lift": 3.17,
+    "top_20_capture_rate": 0.5109,
+    "top_20_lift": 2.55
+}

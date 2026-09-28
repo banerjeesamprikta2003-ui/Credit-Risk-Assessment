@@ -1,0 +1,5 @@
+{
+    "model": "XGBoost",
+    "calibration_used": true,
+    "decision_threshold": 0.31525174679911877
+}

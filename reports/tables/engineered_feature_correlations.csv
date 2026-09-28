@@ -1,0 +1,15 @@
+,default_next_month
+delay_months_count,0.39839435992672567
+recent_delay_severity,0.396019170757972
+max_delay_severity,0.3703880541540842
+zero_payment_months,0.16339086440905123
+avg_utilization_proxy,0.1156939454601782
+avg_payment_amount,-0.10235438844349616
+max_utilization_proxy,0.08160241787867588
+bill_amount_std,-0.07984229528240941
+payment_amount_std,-0.07402635032907541
+no_positive_bill_history,0.0606527335513845
+recent_bill_change,-0.01923449823138087
+payment_to_bill_ratio,-0.013408986122264058
+avg_bill_amount,-0.012691359868777998
+recent_payment_change,0.00584949911286207
